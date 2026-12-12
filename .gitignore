@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+
+# Large raw Kaggle CSVs (>50MB warning on GitHub); keep data/provider_features.csv tracked
+Train*.csv
+Test*.csv
+data/Train*.csv
+data/Test*.csv
